@@ -1,5 +1,5 @@
 name: diganta_resumee
-description: A new Flutter project.
+description: A Flutter resume app with home, about and projects screens.
 
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
